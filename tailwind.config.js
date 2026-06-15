@@ -7,13 +7,27 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#FFFBF5',
-        surface: '#FFFFFF',
-        textMain: '#4A3728',
-        accent: '#FF8A65',
+        background: '#f8fafc',
+        textMain: '#0f172a',
+        textMuted: '#64748b',
+        accent: '#059669',
+        accentHover: '#047857',
+        skySystem: '#0ea5e9',
+        borderBase: 'rgba(255, 255, 255, 0.4)',
       },
       fontFamily: {
         sans: ['"Inter"', 'sans-serif'],
+      },
+      animation: {
+        'blob': 'blob 7s infinite',
+      },
+      keyframes: {
+        blob: {
+          '0%': { transform: 'translate(0px, 0px) scale(1)' },
+          '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+          '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+          '100%': { transform: 'translate(0px, 0px) scale(1)' },
+        }
       }
     },
   },

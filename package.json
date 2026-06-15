@@ -1,18 +1,19 @@
 {
   "name": "ai-recipe-suggester",
-  "homepage": "https://vedrajsingh.github.io/SmartBite/"
+  "homepage": "https://vedrajsingh.github.io/BiteCraftAI/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
- "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist",
-  "preview": "vite preview"
-},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "@google/genai": "^1.50.1",
+    "framer-motion": "^12.40.0",
     "lucide-react": "^1.8.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
